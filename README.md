@@ -41,7 +41,7 @@ pip install -r requirements.txt
 
 ## Usage
 
-1. Download the dataset from [Kaggle](https://www.kaggle.com/datasets/ninzaami/email-spam-classification) and place `email_spam.csv` in the project root
+1. Download the dataset from [Kaggle](https://www.kaggle.com/datasets/ninzaami/email-spam-classification/data) and place `email_spam.csv` in the project root
 2. Run all cells in `spam-email-bert-classification.ipynb`
 3. The best model checkpoint is saved as `best_spam_bert.pth`
 
