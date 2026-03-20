@@ -32,12 +32,6 @@ This project fine-tunes a pre-trained BERT model to classify emails as spam or n
 └── README.md
 ```
 
-## Requirements
-
-Python 3.10
-```bash
-pip install -r requirements.txt
-```
 
 ## Usage
 
