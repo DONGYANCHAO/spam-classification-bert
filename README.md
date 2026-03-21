@@ -25,12 +25,6 @@ This project fine-tunes a pre-trained BERT model to classify emails as spam or n
 
 > **Note:** The validation set is small (17 samples), which limits the reliability of these metrics. Spam recall in particular (0.40) suggests the model needs more training data to generalize well to the minority class. A larger, more balanced dataset would be the primary next step.
 
-## Project Structure
-```
-├── spam-email-bert-classification.ipynb   # Main notebook
-├── requirements.txt                        # Dependencies
-└── README.md
-```
 
 
 ## Usage
