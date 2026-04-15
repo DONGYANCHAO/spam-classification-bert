@@ -1,0 +1,9 @@
+torch==2.2.0
+transformers==4.37.2
+pandas==2.2.0
+scikit-learn==1.4.0
+mlflow==2.10.0
+matplotlib==3.8.2
+seaborn==0.13.2
+tqdm==4.66.1
+numpy<2.0.0
