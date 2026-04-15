@@ -1,0 +1,22 @@
+training:
+  lr: 2.0e-05
+  batch_size: 16
+  epochs: 5
+  max_seq_len: 128
+  random_seed: 42
+  train_test_split: 0.2
+  early_stopping_patience: 3
+  model_name: bert-base-uncased
+  num_labels: 2
+
+mlflow:
+  tracking_uri: http://localhost:5000
+  experiment_name: spam_classification
+  run_name: null
+  registered_model_name: spam_bert_classifier
+
+data:
+  data_path: data/email_spam.csv
+  text_column: text
+  label_column: label
+  title_column: title
